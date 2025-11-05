@@ -1,0 +1,56 @@
+.card {
+  width: 100%;
+  max-width: 200px;
+  background-color: #222;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s;
+  display: flex;
+  flex-direction: column;
+
+}
+.card:hover {
+  transform: scale(1.05);
+}
+.image {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+
+}
+.title {
+  color: white;
+  padding: 10px;
+  font-size: 1rem;
+  text-align: center;
+  background-color: #111;
+  text-overflow: ellipsis;
+    overflow: hidden; 
+  white-space: nowrap;
+
+}
+@media (max-width: 768px) {
+  .grid {
+    gap: 15px;
+  }
+  .card {
+    max-width: 160px;
+  }
+  .title {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    max-width: 140px;
+  }
+  .image {
+    aspect-ratio: 2 / 3;
+  }
+  .title {
+    font-size: 0.8rem;
+  }
+}

@@ -1,0 +1,15 @@
+.text {
+  padding: 1.5% 20%;
+  background-color: rgb(70, 70, 214);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  margin-bottom: 2rem;
+  font-size: 20%;
+  font-size: 30px;
+}
+a{
+  color: white;
+  text-decoration: none;
+}

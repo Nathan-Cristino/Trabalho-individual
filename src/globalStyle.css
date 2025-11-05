@@ -1,0 +1,33 @@
+/* Garante que html e body ocupem toda a altura da tela */
+html, body, :root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Estilo do body */
+body {
+  background-image: url(./assets/fundo-de-papel-de-parede-colorido-embacado-artistico.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Garante altura mínima total da viewport */
+}
+
+/* Reset global */
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* Container principal */
+.wrapper {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  overflow-x: hidden;
+  overflow-y: auto;
+  flex: 1; /* Faz o conteúdo crescer e empurrar o rodapé, se houver */
+}

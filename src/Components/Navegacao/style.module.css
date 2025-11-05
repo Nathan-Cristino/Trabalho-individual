@@ -1,0 +1,17 @@
+.navegacaoContainer{
+  min-width: 100%;
+  width: 100%;
+  background-color: black;
+  height: 10%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+}
+
+h1{
+  
+  color: blue;
+  font-family: Arial;
+  font-size: 5vw;
+}
